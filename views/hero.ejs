@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>三國英雄清單</title>
+</head>
+<body>
+    <h1>三國英雄清單</h1>
+    <p>學生學號：<strong><%= studentID %></strong></p>
+    <hr>
+    <ul>
+        <% heroList.forEach(function(hero) { %>
+            <li>
+                <strong><%= hero.name %></strong> - 技能：<%= hero.skill %>
+            </li>
+        <% }); %>
+    </ul>
+</body>
+</html>
